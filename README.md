@@ -1,49 +1,46 @@
 
-<div align="center">
+<h2 align="left">👋 Hi there, I'm Kanchan Mundhe!</h2>
 
-# Hi 👋, I'm Kanchan Mundhe
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=KanchanMundhe&label=Profile%20Views&color=blueviolet&style=flat" />
+</p>
 
-### Angular & .NET Full Stack Developer
+### 💻 When I code, I rely on
 
-5+ Years Experience | India | Open to Remote Opportunities
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,react,html,css,bootstrap,tailwind,cs,dotnet,postgres,mysql,azure,git,github,vscode,visualstudio" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/kanchan-mundhe-468144243/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github)](https://github.com/KanchanMundhe)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:kanchanmundhe00@gmail.com)
+### 🚀 What I work on
 
-</div>
+- Angular frontend development (5+ years)
+- ASP.NET Core, C# and Web API (4 years)
+- AngularJS to Angular 19 migration
+- REST APIs, SQL Server and PostgreSQL
+- Azure cloud integrations
 
----
+### 📌 Featured Projects
 
-### 👩‍💻 About Me
+- **Employee Leave Management System** – Angular, ASP.NET Core, SQL Server
+- **School Management Software** – Angular, Web API, PostgreSQL
+- **Flourish Angular Migration** – AngularJS to Angular 19
 
-Full Stack Developer with **5+ years of experience**, specializing in Angular frontend and ASP.NET Core backend development. Experienced in building enterprise applications, REST APIs, and modernizing legacy applications.
+### 📊 My GitHub Contributions
 
-### ⚡ Tech Stack
-
-| Frontend | Backend |
-|---|---|
-| Angular, React | C#, ASP.NET Core |
-| TypeScript, JavaScript | Web API, EF Core |
-| RxJS, NgRx, Signals | LINQ, OOP |
-| HTML, CSS, Bootstrap | SQL Server, PostgreSQL |
-
-**Cloud & Tools:** Azure · Git · GitHub · Jenkins · Postman · Swagger
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=KanchanMundhe&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KanchanMundhe&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
+<p align="center">
+  <img width="32%" src="https://github-readme-stats.vercel.app/api?username=KanchanMundhe&show_icons=true&theme=dark&hide_border=true&hide_title=true" />
+  <img width="32%" src="https://github-readme-streak-stats.herokuapp.com/?user=KanchanMundhe&theme=dark&hide_border=true" />
+  <img width="32%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KanchanMundhe&layout=compact&theme=dark&hide_border=true" />
+</p>
 
 ---
 
-<div align="center">
+<p align="center">
+  💼 <a href="https://www.linkedin.com/in/kanchan-mundhe-468144243/">LinkedIn</a> &nbsp; | &nbsp;
+  📧 <a href="mailto:kanchanmundhe00@gmail.com">Email</a> &nbsp; | &nbsp;
+  💻 <a href="https://github.com/KanchanMundhe">GitHub</a>
+</p>
 
-**✨ Building | Learning | Growing ✨**
-
-</div>
+<p align="center">
+  <b>✨ Code. Learn. Build. Repeat. ✨</b>
+</p>
