@@ -1,18 +1,112 @@
-# 💫 About Me:
-### 👋 About Me<br><br>I'm a **.NET Full Stack Developer and Angular Developer** with **5+ years of software development experience**, specializing in building scalable, responsive, and enterprise-level web applications.<br><br>- 💻 **Frontend:** Angular (12–19), TypeScript, JavaScript, RxJS, NgRx, React.js<br>- ⚙️ **Backend:** C#, ASP.NET Core, Web API, Entity Framework Core<br>- 🗄️ **Databases:** SQL Server, PostgreSQL, Stored Procedures<br>- ☁️ **Cloud:** Microsoft Azure (Functions, Service Bus, App Service)<br>- 🔐 **Security:** JWT Authentication, OAuth, Role-Based Authorization<br>- 🚀 Experienced in AngularJS to Angular 19 migration across 20+ modules.<br>- 📈 Passionate about performance optimization, clean architecture, reusable components, and writing maintainable code.<br>- 🤝 Experienced in Agile/Scrum development and collaborative team environments.<br><br>🌱 Always learning new technologies and improving my problem-solving skills.<br><br>💼 **Open to:*Full-Time Opportunities<br><br>📍 **Location:** India
 
+<div align="center">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/kanchan-mundhe-468144243/) 
+# 👋 Hi, I'm Kanchan Mundhe
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Jasmine](https://img.shields.io/badge/jasmine-%238A4182.svg?style=for-the-badge&logo=jasmine&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Jasmine](https://img.shields.io/badge/-Jasmine-%238A4182?style=for-the-badge&logo=Jasmine&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=KanchanMundhe&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=KanchanMundhe&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=KanchanMundhe&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+### 🚀 Angular & .NET Full Stack Developer
+
+**Building scalable web applications with Angular, C#, ASP.NET Core and Microsoft Azure.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-KanchanMundhe-black?style=for-the-badge&logo=github)](https://github.com/KanchanMundhe)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kanchan-mundhe-468144243/)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:kanchanmundhe00@gmail.com)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=KanchanMundhe&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👩‍💻 About Me
+
+I'm a **Full Stack Developer with 5+ years of software development experience**, specializing in Angular frontend development and .NET backend development.
+
+- 🔭 Working on AngularJS to Angular 19 migration across 20+ modules.
+- 💻 5+ years of Angular development experience.
+- ⚙️ 4 years of hands-on .NET Full Stack development.
+- ☁️ Working experience with Microsoft Azure.
+- 🏗️ Experienced in REST APIs, JWT Authentication and database design.
+- 🌱 Continuously learning modern technologies and improving my skills.
+- 💼 Open to Full-Time Remote Opportunities.
+
+---
+
+## 🛠️ Technical Skills
+
+### 🎨 Frontend Development
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### ⚙️ Backend Development
+
+![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![DotNet](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+### 🗄️ Database & Cloud
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+
+### 🔧 Tools & Technologies
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=KanchanMundhe&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KanchanMundhe&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=KanchanMundhe&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=KanchanMundhe&theme=tokyonight&no-frame=true&row=1&column=6" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+💼 [LinkedIn](https://www.linkedin.com/in/kanchan-mundhe-468144243/)
+
+📧 [Email Me](mailto:kanchanmundhe00@gmail.com)
+
+💻 [GitHub](https://github.com/KanchanMundhe)
+
+**Thanks for visiting my profile! ⭐**
+
+</div>
